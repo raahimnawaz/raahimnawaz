@@ -29,7 +29,7 @@ The flight core for a simulated wildfire-mapping fleet: a tiltrotor mothership a
 Built with:
 
 -  **[liftline](https://github.com/raahimnawaz/liftline)** · *planned: the wing model*: ML aerodynamics that hold up through stall, where the classic theory fails.
--  **[wildfire](https://github.com/raahimnawaz/wildfire)** · [live](https://raahimnawaz.github.io/wildfire/) · *planned: the fire forecast*: predicts where West Coast fires will start and spread, from satellite data.
+-  **[wildfire](https://github.com/raahimnawaz/wildfire)** · [live](https://raahimnawaz.github.io/wildfire/) · *planned: the fire forecast*: predicts where California fires will start and spread, from satellite data.
 
 #### Motorsport
 
