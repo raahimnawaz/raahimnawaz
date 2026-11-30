@@ -6,7 +6,7 @@ My work spans robotics, aerospace, and physics-informed machine learning. I care
 
 Most of my work falls into three lines, each building on earlier projects:
 
-📫 [LinkedIn](https://www.linkedin.com/in/raahim-nawaz-9ab64220b/)
+🌐 [Portfolio](https://portfolio-site-lyart-ten-84.vercel.app/)
 
 ---
 
