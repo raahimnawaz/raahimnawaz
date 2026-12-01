@@ -6,7 +6,7 @@ My work spans robotics, aerospace, and physics-informed machine learning. I care
 
 Most of my work falls into three lines, each building on earlier projects:
 
-🌐 [Portfolio](https://portfolio-site-lyart-ten-84.vercel.app/)
+🌐 [Portfolio](https://raahimnawaz.vercel.app/)
 
 ---
 
