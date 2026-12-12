@@ -17,9 +17,9 @@ A voice-controlled lab assistant with a robot arm, built for the Meta Global AI 
 
 Built from:
 
--  **[singularity-guard](https://github.com/raahimnawaz/singularity-guard)** · *groundwork*: the damped-least-squares control the arm's IK uses, studied on its own. Through a singularity the naive controller asks for **2,434 rad/s**; the damped one, 2.8.
--  **[ros2-vision-nodes](https://github.com/raahimnawaz/ros2-vision-nodes)** · *groundwork*: the same perception → decision → action loop, with hand gestures driving a robot base in Python and ROS 2.
--  **[monocular-vo](https://github.com/raahimnawaz/monocular-vo)** · *planned*: the wrist camera: visual SLAM from a single RGB camera, with foundation-model depth (Depth Anything v2) and a gtsam pose graph. On the TUM RGB-D benchmark, scored against motion-capture ground truth, it tracks all 256 keyframes with no resets, and 53 loop closures cut trajectory error by **36 %**.
+-  **[singularity-guard](https://github.com/raahimnawaz/singularity-guard)** · the damped-least-squares control the arm's IK uses, studied on its own. Through a singularity the naive controller asks for **2,434 rad/s**; the damped one, 2.8.
+-  **[ros2-vision-nodes](https://github.com/raahimnawaz/ros2-vision-nodes)** · the same perception → decision → action loop, with hand gestures driving a robot base in Python and ROS 2.
+-  **[monocular-vo](https://github.com/raahimnawaz/monocular-vo)** · the wrist camera: visual SLAM from a single RGB camera, with foundation-model depth (Depth Anything v2) and a gtsam pose graph. On the TUM RGB-D benchmark, scored against motion-capture ground truth, it tracks all 256 keyframes with no resets, and 53 loop closures cut trajectory error by **36 %**.
 
 #### Wildfire drone
 
@@ -28,19 +28,19 @@ The flight core for a simulated wildfire-mapping fleet: a tiltrotor mothership a
 
 Built with:
 
--  **[liftline](https://github.com/raahimnawaz/liftline)** · *planned: the wing model*: ML aerodynamics that hold up through stall, where the classic theory fails.
--  **[wildfire](https://github.com/raahimnawaz/wildfire)** · [live](https://raahimnawaz.github.io/wildfire/) · *planned: the fire forecast*: predicts where California fires will start and spread, from satellite data.
+-  **[liftline](https://github.com/raahimnawaz/liftline)* · the wing model*: ML aerodynamics that hold up through stall, where the classic theory fails.
+-  **[wildfire](https://github.com/raahimnawaz/wildfire)* · [live](https://raahimnawaz.github.io/wildfire/) · the fire forecast*: predicts where California fires will start and spread, from satellite data.
 
 #### Motorsport
 
-**[parc-ferme](https://github.com/raahimnawaz/parc-ferme)** · [live](https://raahimnawaz.github.io/parc-ferme/) · *Python · Numba · Bayesian Modeling*<br>
+*[parc-ferme](https://github.com/raahimnawaz/parc-ferme)* · [live](https://raahimnawaz.github.io/parc-ferme/) · *Python · Numba · Bayesian Modeling*<br>
 Post-session engineering debriefs for 2026 F1, worked out from public timing data by physics models checked against what the cars actually did. A digital 2026 car laps in **0.3 ms**, and a test bench with known answers recovers each team's mechanical grip to **0.3 %**.
 
 Built on:
 
--  **[engine-map-pinn](https://github.com/raahimnawaz/engine-map-pinn)** · *in use: track model and lap simulator*: a better racing line saves **53 s** at the Nürburgring; doubling the power gains only **5–6 %**.
--  **[vehicle-dynamics-estimation](https://github.com/raahimnawaz/vehicle-dynamics-estimation)** · *planned: tyres and brakes*: five estimators, from a Kalman filter to physics-informed neural networks, compared on the same braking data. The C++ port runs a filter step in **7 ns**.
--  **[apex-forecast](https://github.com/raahimnawaz/apex-forecast)** · [live](https://raahimnawaz.github.io/apex-forecast/) · *planned: race strategy*: Bayesian F1 race forecasts for 2026. **93 %** of the finishing order comes down to the car.
+-  **[engine-map-pinn](https://github.com/raahimnawaz/engine-map-pinn)* · track model and lap simulator*: a better racing line saves **53 s** at the Nürburgring; doubling the power gains only **5–6%**.
+-  **[vehicle-dynamics-estimation](https://github.com/raahimnawaz/vehicle-dynamics-estimation)* · tyres and brakes*: five estimators, from a Kalman filter to physics-informed neural networks, compared on the same braking data. The C++ port runs a filter step in **7 ns**.
+-  **[apex-forecast](https://github.com/raahimnawaz/apex-forecast)* · [live](https://raahimnawaz.github.io/apex-forecast/) · race strategy*: Bayesian F1 race forecasts for 2026. **93 %** of the finishing order comes down to the car.
 
 #### Also
 
