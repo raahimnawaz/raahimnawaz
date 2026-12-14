@@ -45,7 +45,7 @@ Built on:
 #### Also
 
   - **[rsna-knee-abnormality-detection](https://github.com/raahimnawaz/rsna-knee-abnormality-detection)** · *Kaggle*: twelve findings per knee MRI, learned only from free-text radiology reports, with no paid API or compute. I found that every report-trained model treats three separate arthritis findings as one, and trained a model to separate them. Final submission 0.943 AUROC (Top 8%) on the private leaderboard.
-- [flux](https://raahimnawaz.github.io/flux/) (interactive visualizations of the math behind robotics and machine learning) · [neutrino-atlas-reconstruction](https://github.com/raahimnawaz/neutrino-atlas-reconstruction) (finding neutrinos in real ATLAS collision data) · [poker-trainer](https://github.com/raahimnawaz/poker-trainer) (No-Limit Hold'em against bots, with each opponent's range inferred from their own play and every decision graded)
+- [hud](https://github.com/raahimnawaz/hud) (a Rust console for engineering work: projects, machines and drives on one screen, every action gated and logged, runs from a USB stick) · [neutrino-atlas-reconstruction](https://github.com/raahimnawaz/neutrino-atlas-reconstruction) (finding neutrinos in real ATLAS collision data) · [poker-trainer](https://github.com/raahimnawaz/poker-trainer) (No-Limit Hold'em against bots, with each opponent's range inferred from their own play and every decision graded)
 
 ---
 
